@@ -1,0 +1,12 @@
+{
+  "name": "agenda-actions",
+  "version": "1.0.0",
+  "description": "Sistema de agenda com CI/CD",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js",
+    "start": "node index.js"
+  },
+  "keywords": ["agenda", "cicd", "github-actions"],
+  "author": "Thiago Davanzo"
+}
